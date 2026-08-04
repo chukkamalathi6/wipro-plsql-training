@@ -13,6 +13,9 @@ SQL & PL/SQL practice queries — Wipro PBL training
 | 05_group_functions.sql | Group Functions & Aggregation |
 | 06_set_operators.sql | Set Operators (UNION, UNION ALL) |
 | 07_joins.sql | Joins (Natural, Equi, Self, Outer, Non-Equi) |
+| 08_subqueries.sql | Sub Queries, Correlated Sub Queries, Inline Views, WITH Clause |
+| 09_ddl_statements.sql | Using DDL Statements to Create and Manage Tables |
+| 10_dml_statements.sql | Manipulating Data — INSERT, UPDATE, DELETE, MERGE, Locking |
 
 Each file contains the assignment question as a comment, followed by the SQL query and sample output.
 
