@@ -24,8 +24,9 @@ Each file contains the assignment question as a comment, followed by the SQL que
 
 ## Setup
 
-Files `04` through `07` use the standard `EMP` / `DEPT` sample tables, created at the top of `03_select_where.sql`. Run that file first if starting from scratch.
+Files 04 through 13 use the standard EMP / DEPT sample tables, created at the top of 03_select_where.sql. Run that file first if starting from scratch.
 
+Files 09 (DDL) and 10 (DML) also create their own additional tables (dept1, emp1, emp2, emp3, emp_test, etc.) as part of the exercises themselves — those are created inline within each file, no separate setup needed.
 ## Tools Used
 
 - Oracle Database 23ai Free
