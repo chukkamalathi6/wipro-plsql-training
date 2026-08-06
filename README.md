@@ -16,6 +16,9 @@ SQL & PL/SQL practice queries — Wipro PBL training
 | 08_subqueries.sql | Sub Queries, Correlated Sub Queries, Inline Views, WITH Clause |
 | 09_ddl_statements.sql | Using DDL Statements to Create and Manage Tables |
 | 10_dml_statements.sql | Manipulating Data — INSERT, UPDATE, DELETE, MERGE, Locking |
+| 11_intro_to_plsql.sql | Introduction to PL/SQL — blocks, variables, control structures, exceptions |
+| 12_plsql_variables.sql | Declaring PL/SQL Variables — identifiers, datatypes, %TYPE/%ROWTYPE, constants, operators, scope |
+| 13_writing_executable_statements.sql | Writing Executable Statements — lexical units, SQL functions, conversions, nested blocks, sequences |
 
 Each file contains the assignment question as a comment, followed by the SQL query and sample output.
 
